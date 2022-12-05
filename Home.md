@@ -14,3 +14,4 @@ go get -u github.com/labstack/echo
 ### 質問集
 
 [[Go言語でシンプルなWebAPIを作りたいんだけど、おすすめのディレクトリ構成はあるかな？]]
+[[mysqlのdatabase_nameはどんな名前がいいかな？]]
