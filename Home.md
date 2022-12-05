@@ -2,7 +2,7 @@ Welcome to the open-ai-challenge wiki!
 
 ### 作業履歴
 
-## go.mod に初期化して gorm, mysql, echo をインストールするコマンドを書いてもらえる？
+1. go.mod に初期化して gorm, mysql, echo をインストールするコマンドを書いてもらえる？
 
 ```
 go mod init
